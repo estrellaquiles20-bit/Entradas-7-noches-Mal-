@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Entradas 7 noches Malú</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#6a11cb,#2575fc);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+h1{
+    margin-bottom:30px;
+}
+a{
+    display:block;
+    background:white;
+    color:#2575fc;
+    padding:15px;
+    margin:12px auto;
+    max-width:400px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+a:hover{
+    transform:scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<h1>🎤 Entradas 7 noches Malú</h1>
+
+<a href="https://r131m3f5.r.us-west-2.awstrack.me/L0/https:%2F%2Fwww.enterticket.es%2Feventos%2Fmalu-madrid-20-feb-2026-452076%3Fhttp_referer=ambassador_27450656/1/0101019c04a5adb9-d616de84-9395-4e92-bb24-9003666e19e9-000000/8g5z7nV50Ku0MMTTO9dTq6W8DAs=464">📅 20 Febrero</a>
+
+<a href="https://r131m3f5.r.us-west-2.awstrack.me/L0/https:%2F%2Fwww.enterticket.es%2Feventos%2Fmalu-madrid-22-feb-2026-105490%3Fhttp_referer=ambassador_27450816/1/0101019c04a689cb-8363bb94-2e4b-476e-a4bb-168733eda868-000000/SLpOWutTolWWXM2yjKU8IffO8nU=464">📅 22 Febrero</a>
+
+<a href="https://r131m3f5.r.us-west-2.awstrack.me/L0/https:%2F%2Fwww.enterticket.es%2Feventos%2Fmalu-madrid-1-mar-2026-913375%3Fhttp_referer=ambassador_27451189/1/0101019c04a783b9-bc8284cc-d5e3-4b5d-8ff5-782b877f7e58-000000/k94senq2cv32QK3oNqQhdhT5g-g=464">📅 1 Marzo</a>
+
+<a href="https://r131m3f5.r.us-west-2.awstrack.me/L0/https:%2F%2Fwww.enterticket.es%2Feventos%2Fmalu-madrid-5-mar-2026-682432%3Fhttp_referer=ambassador_27450866/1/0101019c04a7cb42-f3e4b546-9e98-4828-9d22-faed009e728c-000000/WeAOVIGBb21YDhKLym0-cRbKBqo=464">📅 5 Marzo</a>
+
+<a href="https://r131m3f5.r.us-west-2.awstrack.me/L0/https:%2F%2Fwww.enterticket.es%2Feventos%2Fmalu-madrid-12-mar-2026-814314%3Fhttp_referer=ambassador_27451207/1/0101019c04a7f38b-be8154f0-0623-4e42-9b0b-c4602e60a6da-000000/X2Letj9fsjsBMvRjI4d2GuIlIgQ=464">📅 12 Marzo</a>
+
+<a href="https://r131m3f5.r.us-west-2.awstrack.me/L0/https:%2F%2Fwww.enterticket.es%2Feventos%2Fmalu-madrid-13-mar-2026-590368%3Fhttp_referer=ambassador_27451220/1/0101019c04a802ef-93f43ede-99d6-4a8a-8f4a-33877974e47c-000000/svjogk9BFi7zYHR6vq8AY6oxeYI=464">📅 13 Marzo</a>
+
+<a href="https://r131m3f5.r.us-west-2.awstrack.me/L0/https:%2F%2Fwww.enterticket.es%2Feventos%2Fmalu-madrid-15-mar-2026-997260%3Fhttp_referer=ambassador_27450830/1/0101019c04a890ee-864c4c46-f4ad-4ab3-8566-8499c74d5a68-000000/cXkANLBirWwGb27G3UbCExHKOUw=464">📅 15 Marzo</a>
+
+</body>
+</html>
